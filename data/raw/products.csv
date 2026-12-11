@@ -1,0 +1,51 @@
+product_id,product_name,category,unit_cost,list_price,supplier_id
+SKU-1001,Wireless Earbuds,Electronics Accessories,890.0,1980.0,SUP-111
+SKU-1002,USB-C Hub,Electronics Accessories,,940.0,SUP-105
+SKU-1003,Power Bank 20000mAh,electronics accessories ,1760.0,3780.0,SUP-106
+SKU-1004,Phone Stand,Electronics Accessories,1250.0,2520.0,SUP-109
+SKU-1005,Fast Charger 65W,Electronics Accessories,770.0,1440.0,SUP-103
+SKU-1006,Bluetooth Speaker,electronics accessories ,1600.0,3290.0,SUP-109
+SKU-1007,Laptop Sleeve,electronics accessories ,1750.0,3740.0,SUP-109
+SKU-1008,Braided Cable,electronics accessories ,700.0,1440.0,SUP-108
+SKU-1009,Webcam HD,Electronics Accessories,730.0,1490.0,SUP-102
+SKU-1010,Mouse Pad RGB,Electronics Accessories,400.0,860.0,SUP-102
+SKU-1011,Oversized Cotton Tee,Apparel,560.0,1120.0,SUP-109
+SKU-1012,Slim Fit Chinos,Apparel,760.0,1520.0,SUP-109
+SKU-1013,Zip-Up Hoodie,Apparel,1010.0,1710.0,SUP-107
+SKU-1014,Linen Shirt,Apparel,260.0,460.0,SUP-108
+SKU-1015,Athletic Joggers,Apparel,590.0,1010.0,SUP-107
+SKU-1016,Denim Jacket,Apparel,600.0,1230.0,SUP-105
+SKU-1017,Polo T-Shirt,Apparel,700.0,1210.0,SUP-103
+SKU-1018,Thermal Vest,apparel ,720.0,1410.0,SUP-110
+SKU-1019,Cargo Shorts,Apparel,280.0,570.0,SUP-104
+SKU-1020,Graphic Sweatshirt,Apparel,820.0,1620.0,SUP-104
+SKU-1021,Running Sneakers,Footwear,2000.0,4050.0,SUP-109
+SKU-1022,Casual Loafers,Footwear,1210.0,2640.0,SUP-110
+SKU-1023,Slip-On Sandals,Footwear,,1960.0,SUP-109
+SKU-1024,High-Top Trainers,Footwear,1370.0,2600.0,SUP-105
+SKU-1025,Formal Derbies,Footwear,790.0,1410.0,SUP-108
+SKU-1026,Canvas Shoes,Footwear,2140.0,3850.0,SUP-102
+SKU-1027,Trail Shoes,footwear ,950.0,2120.0,SUP-106
+SKU-1028,Memory Foam Slides,Footwear,1580.0,3250.0,SUP-105
+SKU-1029,Leather Boots,Footwear,1640.0,3460.0,SUP-111
+SKU-1030,Gym Trainers,Footwear,2170.0,4100.0,SUP-101
+SKU-1031,Insulated Flask 1L,home & kitchen ,1320.0,2440.0,SUP-104
+SKU-1032,French Press,Home & Kitchen,490.0,1000.0,SUP-104
+SKU-1033,Non-Stick Pan,Home & Kitchen,1290.0,2650.0,SUP-109
+SKU-1034,Spice Organizer,Home & Kitchen,540.0,1100.0,SUP-110
+SKU-1035,LED Desk Lamp,Home & Kitchen,1500.0,3340.0,SUP-105
+SKU-1036,Bamboo Cutting Board,Home & Kitchen,650.0,1360.0,SUP-103
+SKU-1037,Ceramic Mug Set,Home & Kitchen,,2900.0,SUP-104
+SKU-1038,Electric Kettle,Home & Kitchen,330.0,680.0,SUP-102
+SKU-1039,Storage Jar Set,home & kitchen ,1050.0,1870.0,SUP-101
+SKU-1040,Silicone Baking Mat,Home & Kitchen,430.0,800.0,SUP-108
+SKU-1041,Yoga Mat 6mm,Fitness Gear,310.0,580.0,SUP-107
+SKU-1042,Resistance Bands Set,Fitness Gear,870.0,1910.0,SUP-111
+SKU-1043,Adjustable Dumbbells,Fitness Gear,880.0,1560.0,SUP-103
+SKU-1044,Jump Rope Pro,Fitness Gear,1590.0,3070.0,SUP-105
+SKU-1045,Foam Roller,Fitness Gear,650.0,1290.0,SUP-103
+SKU-1046,Pull-Up Bar,Fitness Gear,450.0,810.0,SUP-103
+SKU-1047,Shaker Bottle,Fitness Gear,1170.0,2330.0,SUP-108
+SKU-1048,Gym Gloves,Fitness Gear,540.0,990.0,SUP-110
+SKU-1049,Kettlebell 8kg,Fitness Gear,690.0,1260.0,SUP-107
+SKU-1050,Ab Wheel Roller,Fitness Gear,300.0,500.0,SUP-104
